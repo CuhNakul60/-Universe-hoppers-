@@ -1,0 +1,29 @@
+{
+  "name": "Dungeons & Dragons",
+  "slug": "dungeons-and-dragons",
+  "genre": "tabletop fantasy adventure",
+  "power_system": "classes, spells, dice rolls, leveling up",
+  "locations": [
+    "a tavern where every quest begins",
+    "the Forgotten Realms",
+    "a dragon's hoard deep underground",
+    "Waterdeep",
+    "a dungeon nobody has mapped"
+  ],
+  "people": [
+    {"name": "a dungeon master", "trait": "narrates the world, rolls behind a screen"},
+    {"name": "a party of adventurers", "trait": "fighter, cleric, rogue, wizard — found family"},
+    {"name": "an ancient dragon", "trait": "hoards gold and older grudges"}
+  ],
+  "events": [
+    {"text": "rolled a natural 20 and the whole table lost it", "drive": "wonder", "mood": 8},
+    {"text": "joined a party in a tavern and took a quest nobody else wanted", "drive": "bond", "mood": 7},
+    {"text": "talked his way past a dragon instead of fighting it", "drive": "purpose", "mood": 6},
+    {"text": "rolled a natural 1 at the worst possible moment", "drive": "mastery", "mood": -4},
+    {"text": "leveled up and felt the world rewrite his stats", "drive": "mastery", "mood": 6},
+    {"text": "learned what people here take to change how they feel: healing potions, tavern ale, and herbs the druids won't name", "drive": "wonder", "mood": 2}
+  ],
+  "arc_goal": "Live a full campaign — join a party, finish the quest, and learn what the dice decide versus what he decides",
+  "arc_length_days": 7,
+  "substances": "healing potions, tavern ale, and herbs the druids won't name"
+}

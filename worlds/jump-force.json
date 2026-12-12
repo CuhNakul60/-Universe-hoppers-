@@ -1,0 +1,25 @@
+{
+  "name": "Jump Force",
+  "slug": "jump-force",
+  "genre": "anime crossover arena",
+  "power_system": "everyone's powers at once",
+  "locations": [
+    "the Jump Force base",
+    "a shattered Times Square"
+  ],
+  "people": [
+    {
+      "name": "heroes from a dozen worlds",
+      "trait": "all watching each other"
+    }
+  ],
+  "events": [
+    {
+      "text": "fought beside people whose stories he only half knew",
+      "drive": "bond",
+      "mood": 7
+    }
+  ],
+  "arc_goal": "Hold a team of strangers together",
+  "arc_length_days": 5
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Fallout",
+  "slug": "fallout",
+  "genre": "post-nuclear wasteland",
+  "power_system": "radiation, power armor, bottle caps",
+  "locations": [
+    "a ruined highway",
+    "a settlement built from scrap",
+    "a Vault door, still sealed"
+  ],
+  "people": [
+    {
+      "name": "a wandering trader",
+      "trait": "has seen everything, sells most of it"
+    },
+    {
+      "name": "a Brotherhood knight",
+      "trait": "power armor, strict code"
+    }
+  ],
+  "events": [
+    {
+      "text": "traded stories for clean water under a dead sky",
+      "drive": "bond",
+      "mood": 5
+    },
+    {
+      "text": "found a pre-war holotape of a family laughing",
+      "drive": "wonder",
+      "mood": -3
+    },
+    {
+      "text": "helped a settlement fix its water purifier",
+      "drive": "purpose",
+      "mood": 8
+    }
+  ],
+  "arc_goal": "Decide what rebuilding even means after the end",
+  "arc_length_days": 7
+}

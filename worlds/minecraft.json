@@ -1,0 +1,26 @@
+{
+  "name": "Minecraft",
+  "slug": "minecraft",
+  "genre": "blocky sandbox survival",
+  "power_system": "crafting and building",
+  "locations": [
+    "a plains village",
+    "a deep cave",
+    "a house he built himself"
+  ],
+  "people": [
+    {
+      "name": "a villager",
+      "trait": "hmm"
+    }
+  ],
+  "events": [
+    {
+      "text": "built a house block by block and it felt like his",
+      "drive": "mastery",
+      "mood": 8
+    }
+  ],
+  "arc_goal": "Make a home in a world made of pieces",
+  "arc_length_days": 5
+}

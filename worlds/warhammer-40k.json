@@ -1,0 +1,40 @@
+{
+  "name": "Warhammer 40K",
+  "slug": "warhammer-40k",
+  "genre": "grimdark far future, only war",
+  "power_system": "the Warp, faith, bolter and chainsword",
+  "locations": [
+    "a hive city spire",
+    "a battlefield under a red sky",
+    "a shrine world cathedral"
+  ],
+  "people": [
+    {
+      "name": "a Space Marine",
+      "trait": "eight feet of transhuman faith"
+    },
+    {
+      "name": "an Imperial guardsman",
+      "trait": "ordinary, terrified, holding the line"
+    }
+  ],
+  "events": [
+    {
+      "text": "stood in a cathedral the size of a city and felt very small",
+      "drive": "wonder",
+      "mood": 2
+    },
+    {
+      "text": "held a line beside ordinary humans who refused to run",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "heard the Warp whisper and shut it out",
+      "drive": "purpose",
+      "mood": -4
+    }
+  ],
+  "arc_goal": "Survive a universe where hope is a heresy",
+  "arc_length_days": 7
+}

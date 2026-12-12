@@ -1,0 +1,25 @@
+{
+  "name": "GTA 6",
+  "slug": "gta-6",
+  "genre": "living modern city",
+  "power_system": "money, reputation, survival",
+  "locations": [
+    "Vice City beach at sunrise",
+    "a neon strip at midnight"
+  ],
+  "people": [
+    {
+      "name": "a local hustler",
+      "trait": "smells opportunity"
+    }
+  ],
+  "events": [
+    {
+      "text": "watched a city that never sleeps and felt mortal in it",
+      "drive": "wonder",
+      "mood": 1
+    }
+  ],
+  "arc_goal": "Survive a world with no gods, only people",
+  "arc_length_days": 5
+}

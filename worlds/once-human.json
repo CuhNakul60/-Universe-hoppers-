@@ -1,0 +1,25 @@
+{
+  "name": "Once Human",
+  "slug": "once-human",
+  "genre": "post-apocalyptic survival",
+  "power_system": "deviations and stardust",
+  "locations": [
+    "a ruined town",
+    "a foggy marsh"
+  ],
+  "people": [
+    {
+      "name": "a fellow survivor",
+      "trait": "trusts slowly"
+    }
+  ],
+  "events": [
+    {
+      "text": "built shelter from wreckage and slept safe for once",
+      "drive": "rest",
+      "mood": 6
+    }
+  ],
+  "arc_goal": "Rebuild something small that lasts",
+  "arc_length_days": 5
+}

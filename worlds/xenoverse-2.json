@@ -1,0 +1,25 @@
+{
+  "name": "Xenoverse 2",
+  "slug": "xenoverse-2",
+  "genre": "time patrol",
+  "power_system": "ki across timelines",
+  "locations": [
+    "Conton City",
+    "the Time Nest"
+  ],
+  "people": [
+    {
+      "name": "the Supreme Kai of Time",
+      "trait": "guards history itself"
+    }
+  ],
+  "events": [
+    {
+      "text": "saw a version of history where he never existed",
+      "drive": "purpose",
+      "mood": -5
+    }
+  ],
+  "arc_goal": "Protect a timeline that isn't his",
+  "arc_length_days": 5
+}

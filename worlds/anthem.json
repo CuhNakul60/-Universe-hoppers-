@@ -1,0 +1,25 @@
+{
+  "name": "Anthem",
+  "slug": "anthem",
+  "genre": "exosuit frontier",
+  "power_system": "javelin suits, the Anthem of Creation",
+  "locations": [
+    "Fort Tarsis",
+    "the wilds beyond the wall"
+  ],
+  "people": [
+    {
+      "name": "a fellow freelancer",
+      "trait": "flies like she was born to it"
+    }
+  ],
+  "events": [
+    {
+      "text": "flew over a jungle in a javelin and laughed out loud",
+      "drive": "wonder",
+      "mood": 9
+    }
+  ],
+  "arc_goal": "Learn what the Anthem of Creation wants",
+  "arc_length_days": 5
+}

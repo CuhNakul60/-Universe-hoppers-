@@ -1,0 +1,40 @@
+{
+  "name": "Bleach",
+  "slug": "bleach",
+  "genre": "soul reapers and hollows",
+  "power_system": "reiatsu, zanpakuto, bankai",
+  "locations": [
+    "Karakura Town rooftops",
+    "the Soul Society gates",
+    "a quiet cemetery"
+  ],
+  "people": [
+    {
+      "name": "a substitute soul reaper",
+      "trait": "carries too much for his age"
+    },
+    {
+      "name": "a shopkeeper in a striped hat",
+      "trait": "knows more than he says"
+    }
+  ],
+  "events": [
+    {
+      "text": "heard a sword whisper a name that wasn't his",
+      "drive": "wonder",
+      "mood": 3
+    },
+    {
+      "text": "stood between a hollow and a soul that couldn't run",
+      "drive": "purpose",
+      "mood": 6
+    },
+    {
+      "text": "thought about his own deaths and what followed him through them",
+      "drive": "bond",
+      "mood": -4
+    }
+  ],
+  "arc_goal": "Face what his soul looks like from the outside",
+  "arc_length_days": 7
+}

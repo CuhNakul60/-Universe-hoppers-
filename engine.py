@@ -89,11 +89,14 @@ def tick(state, rng):
     state.setdefault("teachers", [])
     state.setdefault("lessons", [])
     taught_here = any(t.get("world") == state["current_world"] for t in state["teachers"])
-    if not taught_here and state["day_in_world"] >= 2:
+    # 100-cycle stays: he finds a new teacher every 10 days in a world, always learning.
+    last_taught = max([t.get("day_in_world", 1) for t in state["teachers"]
+                       if t.get("world") == state["current_world"]], default=0)
+    if state["day_in_world"] >= 2 and state["day_in_world"] - last_taught >= 10 or (not taught_here and state["day_in_world"] >= 2):
         teacher = rng.choice(world["people"]) if world["people"] else {"name": "a local teacher", "trait": "lives this world's way"}
         lesson = (f"how {world['name']} really works — {world['power_system']}")
         skill = f"{world['name']}: {world['power_system']}"
-        state["teachers"].append({"world": state["current_world"], "teacher": teacher["name"], "day": state["day"]})
+        state["teachers"].append({"world": state["current_world"], "teacher": teacher["name"], "day": state["day"], "day_in_world": state["day_in_world"]})
         state["lessons"].append({"world": state["current_world"], "teacher": teacher["name"], "lesson": lesson})
         if skill not in state["skills"]:
             state["skills"].append(skill)

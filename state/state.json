@@ -2098,17 +2098,17 @@
     "zero-year"
   ],
   "visited_worlds": [],
-  "day": 3,
+  "day": 4,
   "tick_of_day": 0,
-  "day_in_world": 3,
+  "day_in_world": 4,
   "needs": {
-    "energy": 79,
-    "fullness": 42,
-    "wonder": 67,
-    "bond": 66,
-    "purpose": 58
+    "energy": 80,
+    "fullness": 28,
+    "wonder": 82,
+    "bond": 59,
+    "purpose": 82
   },
-  "mood": 72.51115263999999,
+  "mood": 77.646168121344,
   "memories": [
     "Day 1 (Dragon Ball, day 1) \u2014 At Beerus' planet with Heles, Jafear sat under the stars wondering who set the gods over the universes. Mood 61.",
     "Day 1 (Dragon Ball, day 1) \u2014 At a quiet mountain village, Jafear shared a meal with strangers who asked nothing of him. Mood 67.",
@@ -2117,7 +2117,11 @@
     "Day 2 (Dragon Ball, day 2) \u2014 At Kami's Lookout with Whis, Jafear learned what people here take to change how they feel: Senzu beans that heal anything, and whatever the gods smoke on Beerus' planet. Mood 64.",
     "Day 2 (Dragon Ball, day 2) \u2014 At Kami's Lookout, Jafear shared a meal with strangers who asked nothing of him. Mood 70.",
     "Day 2 (Dragon Ball, day 2) \u2014 At Kami's Lookout, Jafear sat under the stars wondering who set the gods over the universes. Mood 68.",
-    "Day 2 (Dragon Ball, day 2) \u2014 At Beerus' planet, Jafear shared a meal with strangers who asked nothing of him. Mood 72."
+    "Day 2 (Dragon Ball, day 2) \u2014 At Beerus' planet, Jafear shared a meal with strangers who asked nothing of him. Mood 72.",
+    "Day 3 (Dragon Ball, day 3) \u2014 Jafear found a teacher: Heles (God of Destruction of Universe 2, watching him). He asked to learn how Dragon Ball really works \u2014 ki, god ki, transformations, because power he never earned can hurt people in a world he doesn't understand yet. Mood 75.",
+    "Day 3 (Dragon Ball, day 3) \u2014 At a quiet mountain village with a village elder, Jafear shared a meal with strangers who asked nothing of him. Mood 79.",
+    "Day 3 (Dragon Ball, day 3) \u2014 At the Hyperbolic Time Chamber with Heles, Jafear learned what people here take to change how they feel: Senzu beans that heal anything, and whatever the gods smoke on Beerus' planet. Mood 76.",
+    "Day 3 (Dragon Ball, day 3) \u2014 At a quiet mountain village with a village elder, Jafear trained until his ki steadied into a teal aura. Mood 77."
   ],
   "beliefs": [
     "Power means nothing if it doesn't help somebody.",
@@ -2128,16 +2132,47 @@
   ],
   "skills": [
     "elemental control",
-    "creative problem-solving"
+    "creative problem-solving",
+    "Dragon Ball: ki, god ki, transformations"
   ],
   "relationships": {
-    "Heles": 1,
+    "Heles": 4,
     "Whis": 2,
-    "a village elder": 1
+    "a village elder": 3
   },
   "inventory": [],
-  "teachers": [],
-  "lessons": [],
-  "consequences": [],
-  "reputation": {}
+  "teachers": [
+    {
+      "world": "dragon-ball",
+      "teacher": "Heles",
+      "day": 3,
+      "day_in_world": 3
+    }
+  ],
+  "lessons": [
+    {
+      "world": "dragon-ball",
+      "teacher": "Heles",
+      "lesson": "how Dragon Ball really works \u2014 ki, god ki, transformations"
+    }
+  ],
+  "consequences": [
+    {
+      "world": "dragon-ball",
+      "kind": "gratitude",
+      "cause": "shared a meal with strangers who asked nothing of him",
+      "due_day": 6,
+      "person": "a village elder"
+    },
+    {
+      "world": "dragon-ball",
+      "kind": "gratitude",
+      "cause": "trained until his ki steadied into a teal aura",
+      "due_day": 6,
+      "person": "a village elder"
+    }
+  ],
+  "reputation": {
+    "dragon-ball": 2
+  }
 }

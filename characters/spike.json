@@ -1,0 +1,20 @@
+{
+  "name": "Spike",
+  "title": "the masked one",
+  "drives": {
+    "wonder": 0.6,
+    "bond": 0.6,
+    "mastery": 0.9,
+    "rest": 0.4,
+    "purpose": 0.8
+  },
+  "skills": [
+    "braid-end knives",
+    "stealth"
+  ],
+  "origin": [
+    "I am Spike. Before, a solid black afro and casual clothes.",
+    "After awakening: braids black, white and turquoise with gold bands, knives at the ends, and a hooded armored mask with glowing turquoise eyes.",
+    "I wear the conical straw hat, same as Buw."
+  ]
+}

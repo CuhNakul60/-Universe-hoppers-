@@ -1,0 +1,20 @@
+{
+  "name": "CeAira",
+  "title": "the unicorn",
+  "drives": {
+    "wonder": 0.8,
+    "bond": 0.9,
+    "mastery": 0.6,
+    "rest": 0.5,
+    "purpose": 0.8
+  },
+  "skills": [
+    "rope darts",
+    "size shifting"
+  ],
+  "origin": [
+    "I am CeAira, Jodie's sister, and in the story a full unicorn.",
+    "I have two forms and no awakening: unicorn in black, gold, purple and teal, and a human form whose size I choose freely.",
+    "Black, purple and gold are my colors. I took Saw's place."
+  ]
+}

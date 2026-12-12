@@ -1,0 +1,20 @@
+{
+  "name": "Brotue",
+  "title": "Bro, the four-armed",
+  "drives": {
+    "wonder": 0.7,
+    "bond": 0.8,
+    "mastery": 0.6,
+    "rest": 0.7,
+    "purpose": 0.6
+  },
+  "skills": [
+    "toon power",
+    "four-arm grappling"
+  ],
+  "origin": [
+    "I am Brotue. Bro. Before awakening: bald, two arms, two eyes, a peony robe.",
+    "After: long black hair, four arms with the second shoulders at my hips, four eyes, dark armor with gold trim.",
+    "My power bends like a cartoon. Nothing about me is normal and I like it that way."
+  ]
+}

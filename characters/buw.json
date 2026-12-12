@@ -1,0 +1,20 @@
+{
+  "name": "Buw",
+  "title": "the lion-hearted",
+  "drives": {
+    "wonder": 0.5,
+    "bond": 0.9,
+    "mastery": 0.7,
+    "rest": 0.6,
+    "purpose": 0.7
+  },
+  "skills": [
+    "lion spirit",
+    "close combat"
+  ],
+  "origin": [
+    "I am Buw. Before I awakened I looked a tad like Jafear, fully human.",
+    "When I awakened the red mane came, the lion ears, the tail, the red armor.",
+    "A white winged lion is my spirit. Jafear is my brother in everything but blood."
+  ]
+}

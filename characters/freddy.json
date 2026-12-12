@@ -1,0 +1,20 @@
+{
+  "name": "Freddy",
+  "title": "Fredric Rugger",
+  "drives": {
+    "wonder": 0.6,
+    "bond": 0.7,
+    "mastery": 0.7,
+    "rest": 0.5,
+    "purpose": 0.6
+  },
+  "skills": [
+    "unpredictable fighting",
+    "the grin"
+  ],
+  "origin": [
+    "I am Freddy. Fredric Rugger. Before awakening: short black hair, clean-shaven, calm.",
+    "After: red, gold and jet-black hair, red beard, red eyes, and a grin that never quite leaves.",
+    "I am young, fit, and I fight like a joke you only get once."
+  ]
+}

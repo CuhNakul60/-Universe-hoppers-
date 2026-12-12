@@ -93,9 +93,27 @@ def tick(state, rng):
     last_taught = max([t.get("day_in_world", 1) for t in state["teachers"]
                        if t.get("world") == state["current_world"]], default=0)
     if state["day_in_world"] >= 2 and state["day_in_world"] - last_taught >= 10 or (not taught_here and state["day_in_world"] >= 2):
-        teacher = rng.choice(world["people"]) if world["people"] else {"name": "a local teacher", "trait": "lives this world's way"}
-        lesson = (f"how {world['name']} really works — {world['power_system']}")
-        skill = f"{world['name']}: {world['power_system']}"
+        # 10-stage lesson ladder: every visit teaches something new.
+        stages = [
+            "to listen first — how people here actually live",
+            f"the world's way — {world['power_system']}",
+            f"the basics of {world['power_system']}, hands on",
+            f"control — using {world['power_system']} without hurting anyone",
+            "the cost — what this world's power takes from the people who carry it",
+            "the history — how this world became what it is",
+            "a craft of this world, something made by hand and patience",
+            "bonds — who matters here, and how trust is earned",
+            "responsibility — when to step in, and when to let people stand on their own",
+            "teach-back — passing on what he learned, to prove he learned it",
+        ]
+        visit = sum(1 for t in state["teachers"] if t.get("world") == state["current_world"])
+        stage = stages[min(visit, len(stages) - 1)]
+        # Unused teachers first; repeat only when the roster is exhausted, at a deeper stage.
+        used = {t["teacher"] for t in state["teachers"] if t.get("world") == state["current_world"]}
+        pool = [p for p in world["people"] if p["name"] not in used] or world["people"]
+        teacher = rng.choice(pool) if pool else {"name": "a local teacher", "trait": "lives this world's way"}
+        lesson = stage
+        skill = f"{world['name']} stage {min(visit,9)+1}: {stage}"
         state["teachers"].append({"world": state["current_world"], "teacher": teacher["name"], "day": state["day"], "day_in_world": state["day_in_world"]})
         state["lessons"].append({"world": state["current_world"], "teacher": teacher["name"], "lesson": lesson})
         if skill not in state["skills"]:

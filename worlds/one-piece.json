@@ -1,0 +1,34 @@
+{
+  "name": "One Piece",
+  "slug": "one-piece",
+  "genre": "anime world",
+  "power_system": "the rules of this world",
+  "locations": [
+    "somewhere in the world of One Piece"
+  ],
+  "people": [
+    {
+      "name": "someone from this world",
+      "trait": "knows how things work here"
+    }
+  ],
+  "events": [
+    {
+      "text": "arrived in the world of One Piece and took in how different the rules feel",
+      "drive": "wonder",
+      "mood": 4
+    },
+    {
+      "text": "tested himself against what this world throws at people",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "sat with what this world is teaching him about power",
+      "drive": "purpose",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Learn what the world of One Piece demands of the people who live in it",
+  "arc_length_days": 7
+}

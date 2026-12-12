@@ -1,0 +1,41 @@
+{
+  "name": "Sound! Euphonium: The Movie – Our Promise: A Brand New Day",
+  "slug": "sound-euphonium-the-movie-our-promise-a-brand-new-day",
+  "genre": "Crunchyroll anime",
+  "power_system": "whatever this anime runs on — training, bonds, and breaking limits",
+  "locations": [
+    "the world of Sound! Euphonium: The Movie – Our Promise: A Brand New Day",
+    "a place only this anime could have"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of Sound! Euphonium: The Movie – Our Promise: A Brand New Day"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of Sound! Euphonium: The Movie – Our Promise: A Brand New Day start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody here when it counted",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "trained with the cast and learned how this world fights",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "learned what people here take to change how they feel: food, rest, and whatever this world brews",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of Sound! Euphonium: The Movie – Our Promise: A Brand New Day and help who he can",
+  "arc_length_days": 5,
+  "substances": "food, rest, and whatever this world brews"
+}

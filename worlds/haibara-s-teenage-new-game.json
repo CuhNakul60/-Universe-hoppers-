@@ -1,0 +1,41 @@
+{
+  "name": "Haibara's Teenage New Game+",
+  "slug": "haibara-s-teenage-new-game",
+  "genre": "Crunchyroll anime",
+  "power_system": "whatever this anime runs on — training, bonds, and breaking limits",
+  "locations": [
+    "the world of Haibara's Teenage New Game+",
+    "a place only this anime could have"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of Haibara's Teenage New Game+"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of Haibara's Teenage New Game+ start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody here when it counted",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "trained with the cast and learned how this world fights",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "learned what people here take to change how they feel: food, rest, and whatever this world brews",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of Haibara's Teenage New Game+ and help who he can",
+  "arc_length_days": 5,
+  "substances": "food, rest, and whatever this world brews"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)!",
+  "slug": "heroine-saint-no-i-m-an-all-works-maid-and-proud-of-it",
+  "genre": "Crunchyroll anime",
+  "power_system": "whatever this anime runs on — training, bonds, and breaking limits",
+  "locations": [
+    "the world of Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)!",
+    "a place only this anime could have"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)!"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)! start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody here when it counted",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "trained with the cast and learned how this world fights",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "learned what people here take to change how they feel: food, rest, and whatever this world brews",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of Heroine? Saint? No, I'm an All-Works Maid (and Proud of It)! and help who he can",
+  "arc_length_days": 5,
+  "substances": "food, rest, and whatever this world brews"
+}

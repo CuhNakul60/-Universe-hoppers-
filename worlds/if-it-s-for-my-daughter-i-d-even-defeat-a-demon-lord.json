@@ -1,0 +1,41 @@
+{
+  "name": "If It's for My Daughter, I'd Even Defeat a Demon Lord",
+  "slug": "if-it-s-for-my-daughter-i-d-even-defeat-a-demon-lord",
+  "genre": "Crunchyroll anime",
+  "power_system": "whatever this anime runs on — training, bonds, and breaking limits",
+  "locations": [
+    "the world of If It's for My Daughter, I'd Even Defeat a Demon Lord",
+    "a place only this anime could have"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of If It's for My Daughter, I'd Even Defeat a Demon Lord"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of If It's for My Daughter, I'd Even Defeat a Demon Lord start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody here when it counted",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "trained with the cast and learned how this world fights",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "learned what people here take to change how they feel: food, rest, and whatever this world brews",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of If It's for My Daughter, I'd Even Defeat a Demon Lord and help who he can",
+  "arc_length_days": 5,
+  "substances": "food, rest, and whatever this world brews"
+}

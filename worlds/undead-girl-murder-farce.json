@@ -1,0 +1,41 @@
+{
+  "name": "Undead Girl Murder Farce",
+  "slug": "undead-girl-murder-farce",
+  "genre": "Crunchyroll anime",
+  "power_system": "whatever this anime runs on — training, bonds, and breaking limits",
+  "locations": [
+    "the world of Undead Girl Murder Farce",
+    "a place only this anime could have"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of Undead Girl Murder Farce"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of Undead Girl Murder Farce start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody here when it counted",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "trained with the cast and learned how this world fights",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "learned what people here take to change how they feel: food, rest, and whatever this world brews",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of Undead Girl Murder Farce and help who he can",
+  "arc_length_days": 5,
+  "substances": "food, rest, and whatever this world brews"
+}

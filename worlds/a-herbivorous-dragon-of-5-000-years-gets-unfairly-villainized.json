@@ -1,0 +1,41 @@
+{
+  "name": "A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized",
+  "slug": "a-herbivorous-dragon-of-5-000-years-gets-unfairly-villainized",
+  "genre": "Crunchyroll anime",
+  "power_system": "whatever this anime runs on — training, bonds, and breaking limits",
+  "locations": [
+    "the world of A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized",
+    "a place only this anime could have"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody here when it counted",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "trained with the cast and learned how this world fights",
+      "drive": "mastery",
+      "mood": 6
+    },
+    {
+      "text": "learned what people here take to change how they feel: food, rest, and whatever this world brews",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized and help who he can",
+  "arc_length_days": 5,
+  "substances": "food, rest, and whatever this world brews"
+}

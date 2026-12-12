@@ -2123,7 +2123,8 @@
     "Power means nothing if it doesn't help somebody.",
     "Every world has something to teach me, if I stay long enough to learn it.",
     "In Dragon Ball, shared a meal with strangers who asked nothing of him \u2014 that stayed with him.",
-    "Power I didn't earn can hurt people. In every world I find a teacher and learn their way before I jump."
+    "Power I didn't earn can hurt people. In every world I find a teacher and learn their way before I jump.",
+    "Every world remembers what I did in it. Helping, hurting, learning \u2014 it all comes back around."
   ],
   "skills": [
     "elemental control",
@@ -2136,5 +2137,7 @@
   },
   "inventory": [],
   "teachers": [],
-  "lessons": []
+  "lessons": [],
+  "consequences": [],
+  "reputation": {}
 }

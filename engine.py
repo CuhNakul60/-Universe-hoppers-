@@ -147,6 +147,51 @@ def tick(state, rng):
              f"At {location}{who}, {char['name']} {event['text']}. "
              f"Mood {int(state['mood'])}.")
     journal(entry)
+
+    # Cause and effect: actions leave consequences that come back around.
+    state.setdefault("consequences", [])
+    state.setdefault("reputation", {})
+    rep = state["reputation"].get(state["current_world"], 0)
+    mood_v = event.get("mood", 0)
+    if mood_v >= 6:  # a real kindness / heroic act
+        state["reputation"][state["current_world"]] = rep + 1
+        if rng.random() < 0.7:
+            state["consequences"].append({
+                "world": state["current_world"], "kind": "gratitude",
+                "cause": event["text"], "due_day": state["day"] + rng.randint(1, 3),
+                "person": person["name"] if person else None})
+    elif mood_v <= -4:  # something went wrong / someone got hurt
+        state["reputation"][state["current_world"]] = rep - 1
+        state["consequences"].append({
+            "world": state["current_world"], "kind": "fallout",
+            "cause": event["text"], "due_day": state["day"] + rng.randint(1, 2),
+            "person": person["name"] if person else None})
+    # Reputation shapes the day: known-good gets welcomed, known-trouble gets watched
+    if rep >= 3 and rng.random() < 0.4:
+        needs["bond"] = clamp(needs["bond"] + 8)
+        state["mood"] = clamp(state["mood"] + 3)
+        journal(f"  Word travels: people in {world['name']} know {char['name']} helps. Doors open easier.")
+    elif rep <= -2 and rng.random() < 0.4:
+        needs["bond"] = clamp(needs["bond"] - 8)
+        state["mood"] = clamp(state["mood"] - 3)
+        journal(f"  Word travels the other way in {world['name']}: people are wary of {char['name']} now.")
+    # Due consequences land
+    for c in [c for c in state["consequences"] if c["due_day"] <= state["day"]]:
+        state["consequences"].remove(c)
+        if c["kind"] == "gratitude":
+            needs["bond"] = clamp(needs["bond"] + 12)
+            needs["purpose"] = clamp(needs["purpose"] + 8)
+            state["mood"] = clamp(state["mood"] + 5)
+            line = (f"  Cause and effect: because {char['name']} {c['cause']}, "
+                    f"{(c['person'] or 'someone he helped')} came back with thanks, food, and a place at the table.")
+        else:
+            needs["purpose"] = clamp(needs["purpose"] - 10)
+            state["mood"] = clamp(state["mood"] - 6)
+            line = (f"  Cause and effect: {c['cause']} — the fallout found {char['name']}. "
+                    f"He stayed, owned it, and made it right before moving on.")
+            state["reputation"][c["world"]] = state["reputation"].get(c["world"], 0) + 1
+        journal(line)
+        state["memories"].append(line)
     state["memories"].append(entry)
     state["memories"] = state["memories"][-200:]
 
@@ -190,6 +235,17 @@ def jump(state, rng=None):
     state["current_world"] = nxt
     state["day_in_world"] = 1
     new = load_world(nxt)
+    # Cause and effect across worlds: reputation and lessons travel with him.
+    rep_old = state.get("reputation", {}).get(old["slug"], 0)
+    if rep_old >= 3:
+        journal(f"  He leaves {old['name']} remembered as a helper. That name follows him.")
+        state["mood"] = clamp(state["mood"] + 4)
+    elif rep_old <= -2:
+        journal(f"  He leaves {old['name']} with a name to repair. He carries that too.")
+        state["mood"] = clamp(state["mood"] - 4)
+    if state.get("lessons"):
+        last = state["lessons"][-1]
+        journal(f"  He carries {last['teacher']}'s lesson from {last['world']} into {new['name']}.")
     line = (f"  JUMP: {old['name']} arc complete. {load_character(state['active_character'])['name']} "
             f"wakes in {new['name']} ({new['genre']}). Power here: {new['power_system']}. "
             f"New arc: {new['arc_goal']}.")

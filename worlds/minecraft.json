@@ -19,8 +19,14 @@
       "text": "built a house block by block and it felt like his",
       "drive": "mastery",
       "mood": 8
+    },
+    {
+      "text": "learned what people here take to change how they feel: potions brewed from nether wart and blaze powder",
+      "drive": "wonder",
+      "mood": 2
     }
   ],
   "arc_goal": "Make a home in a world made of pieces",
-  "arc_length_days": 5
+  "arc_length_days": 5,
+  "substances": "potions brewed from nether wart and blaze powder"
 }

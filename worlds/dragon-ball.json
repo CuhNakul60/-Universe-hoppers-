@@ -49,8 +49,14 @@
       "text": "sparred with someone stronger and learned from losing",
       "drive": "mastery",
       "mood": 4
+    },
+    {
+      "text": "learned what people here take to change how they feel: Senzu beans that heal anything, and whatever the gods smoke on Beerus' planet",
+      "drive": "wonder",
+      "mood": 2
     }
   ],
   "arc_goal": "Earn Heles' acknowledgment and learn what a God of Destruction actually protects",
-  "arc_length_days": 7
+  "arc_length_days": 7,
+  "substances": "Senzu beans that heal anything, and whatever the gods smoke on Beerus' planet"
 }

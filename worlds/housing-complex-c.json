@@ -1,0 +1,36 @@
+{
+  "name": "Housing Complex C",
+  "slug": "housing-complex-c",
+  "genre": "Cartoon Network universe",
+  "power_system": "cartoon logic, friendship, and whatever this show runs on",
+  "locations": [
+    "the world of Housing Complex C",
+    "the Cartoon Network city block where shows bleed together"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of Housing Complex C"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived an episode of Housing Complex C start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody the cartoon way",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "learned what people here take to change how they feel: snacks, soda, and cartoon physics",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of Housing Complex C and help who he can",
+  "arc_length_days": 5,
+  "substances": "snacks, soda, and cartoon physics"
+}

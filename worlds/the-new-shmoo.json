@@ -1,0 +1,36 @@
+{
+  "name": "The New Shmoo",
+  "slug": "the-new-shmoo",
+  "genre": "Cartoon Network universe",
+  "power_system": "cartoon logic, friendship, and whatever this show runs on",
+  "locations": [
+    "the world of The New Shmoo",
+    "the Cartoon Network city block where shows bleed together"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of The New Shmoo"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived an episode of The New Shmoo start to finish",
+      "drive": "wonder",
+      "mood": 7
+    },
+    {
+      "text": "helped somebody the cartoon way",
+      "drive": "bond",
+      "mood": 7
+    },
+    {
+      "text": "learned what people here take to change how they feel: snacks, soda, and cartoon physics",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of The New Shmoo and help who he can",
+  "arc_length_days": 5,
+  "substances": "snacks, soda, and cartoon physics"
+}

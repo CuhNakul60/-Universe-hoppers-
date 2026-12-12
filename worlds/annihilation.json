@@ -1,0 +1,51 @@
+{
+  "name": "Annihilation",
+  "slug": "annihilation",
+  "genre": "Marvel universe",
+  "power_system": "superpowers, mutant gifts, cosmic energy, and heroism",
+  "locations": [
+    "the world of Annihilation",
+    "New York City, Marvel style",
+    "Avengers Tower"
+  ],
+  "people": [
+    {
+      "name": "the main cast",
+      "trait": "the heart of Annihilation"
+    },
+    {
+      "name": "a hero who helps strangers",
+      "trait": "shows up when it matters"
+    }
+  ],
+  "events": [
+    {
+      "text": "lived a chapter of Annihilation start to finish and helped who he could",
+      "drive": "purpose",
+      "mood": 7
+    },
+    {
+      "text": "stood with heroes when the city needed somebody",
+      "drive": "bond",
+      "mood": 8
+    },
+    {
+      "text": "trained alongside legends and learned from losing",
+      "drive": "mastery",
+      "mood": 5
+    },
+    {
+      "text": "sat on a rooftop after the fight, wondering what makes a hero",
+      "drive": "wonder",
+      "mood": 4
+    },
+    {
+      "text": "learned what people here take to change how they feel: super soldier serum, gamma radiation, and whatever the Avengers keep in the fridge",
+      "drive": "wonder",
+      "mood": 2
+    }
+  ],
+  "arc_goal": "Live every chapter of Annihilation and help who he can along the way",
+  "arc_length_days": 5,
+  "substances": "super soldier serum, gamma radiation, and whatever the Avengers keep in the fridge"
+}

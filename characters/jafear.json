@@ -4,7 +4,8 @@
     "mastery": 0.7,
     "purpose": 0.85,
     "rest": 0.5,
-    "wonder": 0.8
+    "wonder": 0.8,
+    "teacher": 1.0
   },
   "name": "Jafear",
   "slug": "jafear",
@@ -41,5 +42,6 @@
     "training": "He trains every day.",
     "journey": "He lives every chapter of every world he enters, start to finish, before jumping to the next.",
     "purpose": "A god amongst the people, helping in times of need, learning and thriving."
-  }
+  },
+  "teacher_reason": "He woke up a god with power he never earned and no one who taught him how to carry it. Every world runs on something he doesn't understand yet, and power without understanding hurts people. So in each world he looks for a teacher \u2014 someone who lives that world's way \u2014 and learns one new thing before he jumps. Not to get stronger. To be worthy of helping, and to carry a piece of every world with him."
 }

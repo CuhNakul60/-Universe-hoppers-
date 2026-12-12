@@ -83,9 +83,49 @@ def tick(state, rng):
     avg = sum(needs.values()) / len(needs)
     state["mood"] = clamp(state["mood"] + (avg - state["mood"]) * 0.2)
 
+    # Teacher quest: once per world he seeks a teacher and learns one new thing.
+    # Reason: power he never earned, in worlds whose way he doesn't understand yet —
+    # he learns before he helps, so helping doesn't hurt, and carries each world with him.
+    state.setdefault("teachers", [])
+    state.setdefault("lessons", [])
+    taught_here = any(t.get("world") == state["current_world"] for t in state["teachers"])
+    if not taught_here and state["day_in_world"] >= 2:
+        teacher = rng.choice(world["people"]) if world["people"] else {"name": "a local teacher", "trait": "lives this world's way"}
+        lesson = (f"how {world['name']} really works — {world['power_system']}")
+        skill = f"{world['name']}: {world['power_system']}"
+        state["teachers"].append({"world": state["current_world"], "teacher": teacher["name"], "day": state["day"]})
+        state["lessons"].append({"world": state["current_world"], "teacher": teacher["name"], "lesson": lesson})
+        if skill not in state["skills"]:
+            state["skills"].append(skill)
+        needs["purpose"] = clamp(needs["purpose"] + 15)
+        needs["wonder"] = clamp(needs["wonder"] + 10)
+        state["mood"] = clamp(state["mood"] + 6)
+        entry = (f"Day {state['day']} ({world['name']}, day {state['day_in_world']}) — "
+                 f"{char['name']} found a teacher: {teacher['name']} ({teacher.get('trait','')}). "
+                 f"He asked to learn {lesson}, because power he never earned can hurt people "
+                 f"in a world he doesn't understand yet. Mood {int(state['mood'])}.")
+        journal(entry)
+        state["memories"].append(entry)
+        state["memories"] = state["memories"][-200:]
+        rel = state["relationships"].get(teacher["name"], 0)
+        state["relationships"][teacher["name"]] = rel + 2
+        state["tick_of_day"] += 1
+        if state["tick_of_day"] >= 4:
+            state["tick_of_day"] = 0
+            state["day"] += 1
+            state["day_in_world"] += 1
+            needs["energy"] = clamp(needs["energy"] + 40)
+            needs["fullness"] = clamp(needs["fullness"] + 15)
+            journal(f"  Slept. Woke on day {state['day']} in {world['name']}. "
+                    f"Arc: {world['arc_goal']} ({state['day_in_world']}/{world['arc_length_days']} days)")
+            if state["day_in_world"] > world["arc_length_days"]:
+                jump(state, rng)
+        save_state(state)
+        return entry
+
     # Decide: lowest need + character drives pick the event
     drive_need = {"mastery": "purpose", "wonder": "wonder", "bond": "bond",
-                  "purpose": "purpose", "rest": "energy"}
+                  "purpose": "purpose", "rest": "energy", "teacher": "purpose"}
     def score(ev):
         need = drive_need.get(ev["drive"], "purpose")
         hunger = 100 - needs[need]

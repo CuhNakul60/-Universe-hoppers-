@@ -2122,7 +2122,8 @@
   "beliefs": [
     "Power means nothing if it doesn't help somebody.",
     "Every world has something to teach me, if I stay long enough to learn it.",
-    "In Dragon Ball, shared a meal with strangers who asked nothing of him \u2014 that stayed with him."
+    "In Dragon Ball, shared a meal with strangers who asked nothing of him \u2014 that stayed with him.",
+    "Power I didn't earn can hurt people. In every world I find a teacher and learn their way before I jump."
   ],
   "skills": [
     "elemental control",
@@ -2133,5 +2134,7 @@
     "Whis": 2,
     "a village elder": 1
   },
-  "inventory": []
+  "inventory": [],
+  "teachers": [],
+  "lessons": []
 }
